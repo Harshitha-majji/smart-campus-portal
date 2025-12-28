@@ -1,0 +1,40 @@
+body {
+    background: linear-gradient(to right, #1136be, #1136be);
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box {
+    background: white;
+    padding: 30px;
+    width: 400px;
+    border-radius: 12px;
+}
+
+h2 {
+    text-align: center;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background:  #1136be;
+    color: white;
+    border: none;
+    margin-top: 15px;
+}
